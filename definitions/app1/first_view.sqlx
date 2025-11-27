@@ -1,0 +1,8 @@
+config {
+  type: "view",
+  columns: {
+    test: "A description for the test column",
+  }
+}
+
+select 1 as test

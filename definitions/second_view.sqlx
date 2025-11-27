@@ -1,0 +1,3 @@
+config { type: "view" }
+
+select test from ${ref("first_view")}

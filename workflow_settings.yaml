@@ -1,0 +1,4 @@
+defaultProject: project-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+defaultDataset: example_dataset
+defaultAssertionDataset: example_dataset
+dataformCoreVersion: 3.0.35
